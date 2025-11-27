@@ -1,0 +1,30 @@
+{
+    "name": "collegeman/tictactoe",
+    "description": "A Laravel package for Tic-Tac-Toe",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Laravel\\TicTacToe\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Aaron Collegeman"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "collegeman/games": "@dev",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Laravel\\TicTacToe\\TicTacToeServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
